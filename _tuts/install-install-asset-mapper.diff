@@ -33,7 +33,7 @@ index 0000000..dd6181a
 +    background-color: skyblue;
 +}
 diff --git a/composer.json b/composer.json
-index 607b19d..2a81ee1 100644
+index ca89fdf..69d8691 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -15,6 +15,7 @@
@@ -45,15 +45,15 @@ index 607b19d..2a81ee1 100644
          "symfony/dotenv": "6.3.*",
          "symfony/flex": "^2",
 diff --git a/composer.lock b/composer.lock
-index 247562c..c2bfd39 100644
+index 3c120a4..c0e4f74 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "0309a35558e7c8d30928fa98bcfb896a",
-+    "content-hash": "588a0d51c45d075cac992ad18900df68",
+-    "content-hash": "ac260e7e4c726bdff3964bc411ff1fb7",
++    "content-hash": "aae30ab687fb51c6dd1e37385e1bd8cc",
      "packages": [
          {
              "name": "babdev/pagerfanta-bundle",
