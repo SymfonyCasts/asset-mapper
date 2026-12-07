@@ -57,7 +57,7 @@ Si abres templates/base.html.twig, tenemos una etiqueta
 <link> que apunta a este archivo de fuentes.
 
 00:01:03.286 --> 00:01:09.296 align:middle
-Cuando tu sitio ve una etiqueta `, la
+Cuando tu sitio ve una etiqueta <link rel="stylesheet">, la
 descarga antes de renderizar la página.
 
 00:01:09.646 --> 00:01:14.266 align:middle
