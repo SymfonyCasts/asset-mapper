@@ -10,7 +10,7 @@ Si nos desplazamos hacia abajo, podemos ver dónde están nuestras áreas proble
 
 [[[ code('0ed18657ba') ]]]
 
-Cuando tu sitio ve una etiqueta `<link rel="stylesheet">, la descarga antes de renderizar la página. Así que básicamente congela el renderizado de la página hasta que finaliza la descarga.
+Cuando tu sitio ve una etiqueta `<link rel="stylesheet">`, la descarga antes de renderizar la página. Así que básicamente congela el renderizado de la página hasta que finaliza la descarga.
 
 Pero esto es interesante. Abre ese archivo... y tomemos una versión no minificada. Tiene un montón de posibles fuentes. Así es como funciona: nuestro navegador descarga este archivo inmediatamente... pero los archivos de fuentes en sí no se descargarán hasta que y a menos que utilicemos esta fuente. Además, `font-display: swap` le dice al navegador:
 
